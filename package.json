@@ -1,0 +1,12 @@
+{
+  "name": "berk-gapy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт магазина дверей Berk Gapy",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "preview": "node --disable-warning=ExperimentalWarning tools/make_preview.js"
+  }
+}

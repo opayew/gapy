@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админ-панель Berk Gapy</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="../" title="Открыть сайт"><img src="../assets/logo-horizontal.svg" alt="Berk Gapy" width="170" height="33"></a>
+      <nav class="tabs" id="tabs" hidden></nav>
+      <button type="button" class="out" id="logout" hidden>Выйти</button>
+    </div>
+  </header>
+  <main class="wrap block" id="view"></main>
+  <dialog id="dialog"></dialog>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <script src="../js/doors.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

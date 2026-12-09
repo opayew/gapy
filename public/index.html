@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berk Gapy — Aşgabatda gapy dükany</title>
+  <meta name="description" content="Berk Gapy: Aşgabatda gapy dükany. Двери в Ашхабаде с доставкой по Туркменистану. Doors in Ashgabat.">
+  <meta name="theme-color" content="#333333">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#/" aria-label="Berk Gapy"><img src="assets/logo-horizontal.svg" alt="Berk Gapy" width="186" height="36"></a>
+      <nav class="nav" id="nav">
+        <a href="#/catalog" data-t="catalog">Katalog</a>
+        <a href="#/services" data-t="services">Hyzmatlar</a>
+        <a href="#/measure" data-t="measure">Ölçeg</a>
+        <a href="#/contacts" data-t="contacts">Habarlaşmak</a>
+      </nav>
+      <div class="tools">
+        <div class="langs" id="langs" role="group" aria-label="Dil / Язык / Language">
+          <button type="button" data-lang="tk" title="Türkmençe">TM</button>
+          <button type="button" data-lang="ru" title="Русский">RU</button>
+          <button type="button" data-lang="en" title="English">EN</button>
+        </div>
+        <a class="cart" id="cart-link" href="#/order"><span data-t="cart">Sargyt</span> <b id="cart-count" hidden>0</b></a>
+        <button type="button" class="burger" id="menu-button" aria-controls="nav" aria-expanded="false"><span data-t="menu">Menýu</span></button>
+      </div>
+    </div>
+  </header>
+  <p class="demo" id="demo-note" data-t="demo" hidden></p>
+  <main id="view"></main>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <p><b>Berk Gapy</b><br><span id="foot-address"></span></p>
+      <p><a id="foot-phone" href="#/contacts"></a><br><span id="foot-hours"></span></p>
+    </div>
+  </footer>
+  <noscript><p class="demo">JavaScript gerek / Включите JavaScript / Please enable JavaScript</p></noscript>
+  <script src="js/i18n.js"></script>
+  <script src="js/doors.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
